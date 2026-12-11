@@ -27,7 +27,7 @@
     "package": "node scripts/package-release.js"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.0.32",
+    "@opencode/plugin": "2.5.1",
     "@opentui/core": "0.5.17",
     "@opentui/solid": "0.5.17",
     "@babel/core": "^7.28.0",
